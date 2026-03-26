@@ -6,7 +6,7 @@ public class NumberPattern {
             for(int j = 1; j <= i; j++) {
                 System.out.print(j);
             }
-            System.out.println(); // move to next line
+            System.out.println();
         }
     }
 }
