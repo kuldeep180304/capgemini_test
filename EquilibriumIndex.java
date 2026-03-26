@@ -12,7 +12,7 @@ public class EquilibriumIndex {
         int leftSum = 0;
         for (int i = 0; i < arr.length; i++) {
 
-            totalSum -= arr[i]; // right sum
+            totalSum -= arr[i]; 
 
             if (leftSum == totalSum) {
                 System.out.println("Equilibrium Index: " + i);
